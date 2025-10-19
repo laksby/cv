@@ -1,0 +1,8 @@
+{
+  "editor.wordWrapColumn": 120,
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/bower_components": true,
+    "**/*.code-search": true
+  }
+}

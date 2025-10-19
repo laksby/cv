@@ -1,0 +1,34 @@
+{
+  "name": "cv",
+  "version": "1.0.0",
+  "description": "CV",
+  "private": true,
+  "main": "src/main.ts",
+  "scripts": {
+    "start": "ts-node -r tsconfig-paths/register --project tsconfig.json src/main.ts",
+    "test": "npm run typecheck && npm run lint",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src --ext .ts,.tsx",
+    "lint:fix": "eslint src --ext .ts,.tsx --fix",
+    "format": "prettier --write .",
+    "prepare": "husky"
+  },
+  "dependencies": {
+    "@react-pdf/renderer": "^3.3.8",
+    "react": "^18.2.0",
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "^4.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.17",
+    "@types/react": "^18.2.55",
+    "@typescript-eslint/eslint-plugin": "^6.21.0",
+    "@typescript-eslint/parser": "^6.21.0",
+    "eslint": "^8.56.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-react": "^7.33.2",
+    "husky": "^9.0.10",
+    "prettier": "^3.2.5",
+    "typescript": "^5.3.3"
+  }
+}
